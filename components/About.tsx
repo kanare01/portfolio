@@ -45,11 +45,10 @@ const About: React.FC = () => {
             <div className="relative w-72 h-72 md:w-96 md:h-96">
                 <div className="absolute inset-0 bg-primary-600 rounded-3xl rotate-6 opacity-20"></div>
                 <div className="absolute inset-0 bg-indigo-600 rounded-3xl -rotate-6 opacity-20"></div>
-                {/* Changed to a professional workspace/coding image from Unsplash */}
                 <img 
-                    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=800" 
-                    alt="Workspace" 
-                    className="relative w-full h-full object-cover rounded-2xl shadow-xl border-4 border-white dark:border-slate-700 hover:scale-[1.02] transition-all duration-500"
+                    src="https://picsum.photos/800/800?random=10" 
+                    alt="Leon Kanari" 
+                    className="relative w-full h-full object-cover rounded-2xl shadow-xl border-4 border-white dark:border-slate-700 grayscale hover:grayscale-0 transition-all duration-500"
                 />
             </div>
           </div>

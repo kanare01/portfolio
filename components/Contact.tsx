@@ -72,28 +72,13 @@ const Contact: React.FC = () => {
               <div className="mt-10">
                 <p className="text-sm font-medium text-slate-500 dark:text-slate-400 mb-4">Connect with me</p>
                 <div className="flex gap-4">
-                   <a 
-                     href="https://linkedin.com/in/leonkanari" 
-                     target="_blank" 
-                     rel="noreferrer"
-                     className="p-3 bg-slate-50 dark:bg-slate-700 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-primary-600 hover:text-white dark:hover:bg-primary-600 transition-all duration-300"
-                   >
+                   <a href="#" className="p-3 bg-slate-50 dark:bg-slate-700 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-primary-600 hover:text-white dark:hover:bg-primary-600 transition-all duration-300">
                       <Linkedin className="w-5 h-5" />
                    </a>
-                   <a 
-                     href="https://github.com/leonkanari" 
-                     target="_blank" 
-                     rel="noreferrer"
-                     className="p-3 bg-slate-50 dark:bg-slate-700 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-primary-600 hover:text-white dark:hover:bg-primary-600 transition-all duration-300"
-                   >
+                   <a href="#" className="p-3 bg-slate-50 dark:bg-slate-700 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-primary-600 hover:text-white dark:hover:bg-primary-600 transition-all duration-300">
                       <Github className="w-5 h-5" />
                    </a>
-                    <a 
-                      href="#" 
-                      target="_blank" 
-                      rel="noreferrer"
-                      className="p-3 bg-slate-50 dark:bg-slate-700 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-primary-600 hover:text-white dark:hover:bg-primary-600 transition-all duration-300"
-                    >
+                    <a href="#" className="p-3 bg-slate-50 dark:bg-slate-700 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-primary-600 hover:text-white dark:hover:bg-primary-600 transition-all duration-300">
                       <Globe className="w-5 h-5" />
                    </a>
                 </div>

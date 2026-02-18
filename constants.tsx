@@ -25,10 +25,10 @@ export const PROJECTS: Project[] = [
     description: 'A comprehensive admin dashboard for managing products, orders, and customer analytics. Built with Python Flask backend and React frontend.',
     tags: ['React', 'Flask', 'PostgreSQL', 'Tailwind'],
     category: 'Full Stack',
-    imageUrl: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800',
+    imageUrl: 'https://picsum.photos/800/600?random=1',
     githubUrl: 'https://github.com/leonkanari/ecommerce-dash',
-    demoUrl: '#',
-    videoUrl: '#'
+    demoUrl: 'https://demo-link.com',
+    videoUrl: 'https://youtube.com/watch?v=demo1'
   },
   {
     id: '2',
@@ -36,9 +36,9 @@ export const PROJECTS: Project[] = [
     description: 'Collaborative task management application featuring real-time updates using WebSockets and a drag-and-drop Kanban board.',
     tags: ['React', 'TypeScript', 'Firebase', 'Redux'],
     category: 'Frontend',
-    imageUrl: 'https://images.unsplash.com/photo-1540350394557-8d14678e7f91?auto=format&fit=crop&q=80&w=800',
+    imageUrl: 'https://picsum.photos/800/600?random=2',
     githubUrl: 'https://github.com/leonkanari/taskflow',
-    demoUrl: '#'
+    demoUrl: 'https://demo-link.com'
   },
   {
     id: '3',
@@ -46,9 +46,9 @@ export const PROJECTS: Project[] = [
     description: 'A robust REST API gateway handling authentication, rate limiting, and request routing for microservices architecture.',
     tags: ['Python', 'Flask', 'Redis', 'Docker'],
     category: 'Backend',
-    imageUrl: 'https://images.unsplash.com/photo-1558494949-efc02570fbc9?auto=format&fit=crop&q=80&w=800',
+    imageUrl: 'https://picsum.photos/800/600?random=3',
     githubUrl: 'https://github.com/leonkanari/api-gateway',
-    demoUrl: '#'
+    demoUrl: 'https://demo-link.com'
   },
   {
     id: '4',
@@ -56,10 +56,10 @@ export const PROJECTS: Project[] = [
     description: 'Connects graduates with potential employers. Features include profile building, job listings, and mentorship matching.',
     tags: ['React', 'Node.js', 'PostgreSQL', 'Material UI'],
     category: 'Full Stack',
-    imageUrl: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=800',
+    imageUrl: 'https://picsum.photos/800/600?random=4',
     githubUrl: 'https://github.com/leonkanari/alumni-portal',
-    demoUrl: '#',
-    videoUrl: '#'
+    demoUrl: 'https://demo-link.com',
+    videoUrl: 'https://youtube.com/watch?v=demo4'
   }
 ];
 
